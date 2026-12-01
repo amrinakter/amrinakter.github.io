@@ -11,18 +11,13 @@
       content="width=device-width, initial-scale=1.0"
     />
 
-    <meta
-      http-equiv="Content-Security-Policy"
-      content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.jsdelivr.net https://unpkg.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://api.emailjs.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests"
-    />
-
     <meta name="theme-color" content="#050505" />
 
     <meta name="author" content="Alfaz Hossain" />
 
     <meta
       name="description"
-      content="Alfaz Hossain is a Certified Ethical Hacker and Cybersecurity Specialist focused on penetration testing, vulnerability research, bug bounty, security assessment, exploit development, and defensive security."
+      content="Alfaz Hossain is a cybersecurity researcher, bug bounty hunter, and penetration tester based in Noakhali, Bangladesh, focused on vulnerability research and application security."
     />
 
     <meta
@@ -40,7 +35,7 @@
          TITLE
     ========================================================== -->
     <title>
-      Alfaz Hossain | Certified Ethical Hacker & Cybersecurity Specialist
+      Alfaz Hossain | Cybersecurity Researcher & Penetration Tester
     </title>
 
     <!-- =========================================================
@@ -51,24 +46,29 @@
       href="https://alfazhossain.me/"
     />
 
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="preload"
+      as="style"
+      href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700;800;900&amp;family=JetBrains+Mono:wght@400;500;600;700&amp;display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700;800;900&amp;family=JetBrains+Mono:wght@400;500;600;700&amp;display=swap"
+    />
+
     <!-- =========================================================
          FAVICON / WEBSITE ICON
     ========================================================== -->
     <link
       rel="icon"
       type="image/jpeg"
-      href="/profile.jpg"
+      href="/cool.jpg"
     />
-
-    <link
-      rel="shortcut icon"
-      type="image/jpeg"
-      href="/profile.jpg"
-    />
-
     <link
       rel="apple-touch-icon"
-      href="/profile.jpg"
+      href="/cool.jpg"
     />
 
     <!-- =========================================================
@@ -86,22 +86,22 @@
 
     <meta
       property="og:title"
-      content="Alfaz Hossain | Certified Ethical Hacker & Cybersecurity Specialist"
+      content="Alfaz Hossain | Cybersecurity Researcher & Penetration Tester"
     />
 
     <meta
       property="og:description"
-      content="Certified Ethical Hacker and Cybersecurity Specialist specializing in penetration testing, vulnerability research, bug bounty, security assessment, and cybersecurity."
+      content="Cybersecurity researcher, bug bounty hunter, and penetration tester specializing in vulnerability research and application security."
     />
 
     <meta
       property="og:image"
-      content="/profile.jpg"
+      content="https://alfazhossain.me/profile.jpg"
     />
 
     <meta
       property="og:image:alt"
-      content="Alfaz Hossain - Certified Ethical Hacker & Cybersecurity Specialist"
+      content="Alfaz Hossain - Cybersecurity Researcher & Penetration Tester"
     />
 
     <meta
@@ -111,7 +111,7 @@
 
     <meta
       property="og:locale"
-      content="en_US"
+      content="en_BD"
     />
 
     <!-- =========================================================
@@ -124,22 +124,22 @@
 
     <meta
       name="twitter:title"
-      content="Alfaz Hossain | Certified Ethical Hacker & Cybersecurity Specialist"
+      content="Alfaz Hossain | Cybersecurity Researcher & Penetration Tester"
     />
 
     <meta
       name="twitter:description"
-      content="Certified Ethical Hacker and Cybersecurity Specialist focused on penetration testing, vulnerability research, bug bounty, and application security."
+      content="Cybersecurity researcher, bug bounty hunter, and penetration tester focused on vulnerability research and application security."
     />
 
     <meta
       name="twitter:image"
-      content="/profile.jpg"
+      content="https://alfazhossain.me/profile.jpg"
     />
 
     <meta
       name="twitter:image:alt"
-      content="Alfaz Hossain - Cybersecurity Specialist"
+      content="Alfaz Hossain - Cybersecurity Researcher"
     />
 
     <meta
@@ -167,10 +167,19 @@
         "@id": "https://alfazhossain.me/#person",
         "name": "Alfaz Hossain",
         "url": "https://alfazhossain.me/",
-        "image": "/profile.jpg",
-        "jobTitle": "Certified Ethical Hacker & Cybersecurity Specialist",
-        "description": "Certified Ethical Hacker and Cybersecurity Specialist specializing in penetration testing, vulnerability research, bug bounty, security assessment, exploit development and defensive security.",
+        "image": "https://alfazhossain.me/profile.jpg",
+        "jobTitle": "Cybersecurity Researcher, Bug Bounty Hunter & Penetration Tester",
+        "description": "Cybersecurity researcher, bug bounty hunter, and penetration tester based in Noakhali, Bangladesh, specializing in vulnerability research and application security.",
         "nationality": "Bangladeshi",
+        "homeLocation": {
+          "@type": "Place",
+          "name": "Noakhali, Bangladesh",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Noakhali",
+            "addressCountry": "BD"
+          }
+        },
         "knowsAbout": [
           "Cybersecurity",
           "Ethical Hacking",
@@ -237,8 +246,23 @@
           }
         ],
         "sameAs": [
-          "https://github.com/alfazhossain"
+          "https://github.com/alfazhossain",
+          "https://www.linkedin.com/in/alfazhossain/",
+          "https://x.com/AlfazHossain_"
         ]
+      }
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "@id": "https://alfazhossain.me/#profilepage",
+        "url": "https://alfazhossain.me/",
+        "name": "Alfaz Hossain - Cybersecurity Researcher",
+        "mainEntity": {
+          "@id": "https://alfazhossain.me/#person"
+        }
       }
     </script>
 
@@ -252,7 +276,7 @@
         "@id": "https://alfazhossain.me/#website",
         "url": "https://alfazhossain.me/",
         "name": "Alfaz Hossain",
-        "description": "Official portfolio of Alfaz Hossain, Certified Ethical Hacker and Cybersecurity Specialist.",
+        "description": "Official portfolio of Alfaz Hossain, cybersecurity researcher, bug bounty hunter, and penetration tester.",
         "publisher": {
           "@id": "https://alfazhossain.me/#person"
         },
@@ -374,12 +398,18 @@
             "position": 19,
             "name": "CVE-2026-63106 & CVE-2026-63105",
             "url": "https://www.cve.org/CVERecord?id=CVE-2026-63106"
+          },
+          {
+            "@type": "ListItem",
+            "position": 20,
+            "name": "CVE-2026-134654",
+            "url": "https://www.cve.org/CVERecord?id=CVE-2026-134654"
           }
         ]
       }
     </script>
-    <script type="module" crossorigin src="/assets/index-B4DmyIvG.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-DUaduIzz.css">
+    <script type="module" crossorigin src="/assets/index-KY1zpILx.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BWhdWHeA.css">
   </head>
 
   <body>
