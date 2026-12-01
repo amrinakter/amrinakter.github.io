@@ -1,0 +1,94 @@
+# Alfaz Hossain
+
+> Cybersecurity researcher, bug bounty hunter, and penetration tester based in Noakhali, Bangladesh.
+
+Official website: https://alfazhossain.me/
+Email: alfaz.hossain.dev@gmail.com
+GitHub: https://github.com/alfazhossain/
+LinkedIn: https://www.linkedin.com/in/alfazhossain/
+X: https://x.com/AlfazHossain_
+
+## Profile
+
+- 4+ years of experience in vulnerability assessment, penetration testing, and exploit development.
+- 150+ vulnerabilities reported.
+- 13+ VAPT engagements completed.
+- Google VRP leaderboard: Top 3 in Bangladesh; four bug reports accepted.
+- Blue Team Labs Online: Rank #1 in Bangladesh (2024-2025).
+
+## CVE records
+
+- CVE-2026-45488 - Microsoft, listed by MSRC: https://www.cve.org/CVERecord?id=CVE-2026-45488
+- CVE-2026-45650 - Microsoft, listed by MSRC: https://www.cve.org/CVERecord?id=CVE-2026-45650
+- CVE-2026-35429 - Microsoft, listed by MSRC: https://www.cve.org/CVERecord?id=CVE-2026-35429
+- CVE-2026-12348: https://www.cve.org/CVERecord?id=CVE-2026-12348
+- CVE-2026-63106 - SQL Injection: https://www.cve.org/CVERecord?id=CVE-2026-63106
+- CVE-2026-63105 - Stored XSS: https://www.cve.org/CVERecord?id=CVE-2026-63105
+- CVE-2026-134654 - Mailflare Host Header Injection, CVSS 4.0 High (8.6): https://www.cve.org/CVERecord?id=CVE-2026-134654
+
+## Hall of Fame and acknowledgements
+
+The portfolio lists recognition or acknowledgement from:
+
+- Google (four accepted reports)
+- NASA
+- Microsoft / MSRC
+- EC-Council
+- Opera
+- UNESCO
+- The University of Texas at Austin
+- Alibaba Cloud
+- Nokia
+- Sony
+- Samsung
+- Arc Browser
+- Kahf
+- Apple
+- Ecosia
+- Xiaomi
+- World Health Organization (WHO)
+- Drexel University
+- Xsolla
+- DuckDuckGo
+
+Recognition documents displayed on the portfolio:
+
+- NASA Letter of Appreciation
+- EC-Council Certificate of Appreciation
+- Drexel University Bug Bounty Recognition
+
+## Other achievements and events
+
+- Selected for Black Hat USA 2026 (Las Vegas).
+- Invited to BlueHat Asia 2026 (Singapore) by Microsoft Security Response Center.
+- Selected for Black Hat Europe 2026 (London).
+- BCS CTF 2026: 5th place internationally.
+- HackwithIndia 2026: 7th place.
+- HackerOne Bug Hunt Bangladesh 2026: finalist.
+- Hacker's Gambit 2025: Global Sandbox finalist.
+- DIU_CYBERCON 2025: finalist.
+
+## Certifications and training listed on the portfolio
+
+- Certified Red Team Professional (CRTP)
+- Certified Ethical Hacker (CEH)
+- API Security Certified Professional (ASCP)
+- Certified API Security Analyst (CASA)
+- Certified Professional Ethical Hacker (C)PEH)
+- Red Team Analyst (CRTA)
+- Advent of Cyber 2024 (TryHackMe)
+- Certified Network Security Practitioner (CNSP)
+- Multi-Cloud Red Teaming Analyst (MCRTA)
+- Certified API Hacking Expert (CAPIE)
+- Certified Security Awareness 1 (C)SA1)
+- APIsec Certified Practitioner (ACP)
+- Cybersecurity Analyst Job Simulation (Forage)
+
+## Portfolio sections
+
+- Achievements and Hall of Fame: https://alfazhossain.me/#achievements
+- CVE disclosures: https://alfazhossain.me/#cvedisclosure
+- Certifications: https://alfazhossain.me/#certifications
+- About: https://alfazhossain.me/#about
+- Writeups: https://alfazhossain.me/writeups
+- Contact: https://alfazhossain.me/contact
